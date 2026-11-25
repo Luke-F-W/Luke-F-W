@@ -19,6 +19,12 @@
       "image": "https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/ProjImages/NagiSphere.jpg"
     },
     {
+      "name": "Computer Specs Reader",
+      "description": "A team made project with the goal of displaying PCI devices, RAM usage, CPU usage and disk usage on linux machines, also outputs data in a HTML document, CSV and insert into an SQLite table.",
+      "url": "https://github.com/omulhall/cs4421-comp-org-project",
+      "image": "https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/ProjImages/comporg.png"
+    },
+    {
       "name": "GitHub",
       "description": "To see more works, see my GitHub.",
       "url": "https://github.com/Luke-F-W",
