@@ -21,7 +21,7 @@ My main project is [Civie.ie](https://civie.ie), a site that sums up what electe
 
 # A few wins along the way
 
-ZyphAI and Caftrack both placed 3rd in Senior Tech at SciFest, in 2025 and 2024. Before all that, I won Best Librarian at school for volunteering in the library.
+ZyphAI and Caftrack both placed 3rd in Senior Tech at SciFest, in 2025 and 2024.
 
 # Outside of code
 
