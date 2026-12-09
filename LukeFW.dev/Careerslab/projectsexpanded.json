@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "name": "Civie.ie",
+      "description": "Explore the people, decisions, votes and debates shaping Irish politics. I have always been interested in the civic process within ireland, and found websites like lobbying.ie difficult to navigate, and would often break. while projects like lobbyieng.com existed, i felt as if a more comprehensive website was needed, as i believed that seperating lobbying data from bills, debates, questions and votes prevented a comprehensive view of a politicians actions. I learned about web development and CI/CD, and configuring VPS's to host not just a website, but also my own developed API that stores data in an SQLite database, and returns data based on user queries.",
+      "url": "https://civie.ie",
+      "image": "https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/ProjImages/civie.png"
+    },
+    {
+      "name": "CatSpeak",
+      "description": "A simple terminal ASCII cat that can speak your text in a cute way. Made in C. Similar to cowsay but with cats. I have always been interested in making a linux package, capable of even doing a small lightweight task such as this, This project was made in a few days in C. This project taught me alot about managing packages on linux and how to prepare them.",
+      "url": "https://github.com/Luke-F-W/CatSpeak",
+      "image": "https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/ProjImages/Catspeak.jpg"
+    },
+    {
+      "name": "NagiSphere",
+      "description": "A Robocode robot that won Runner-Up at the Games Fleadh 2026 Robocode Competition. Made in Java. This project taught me alot about java, and it was very interesting to have this be my first experience with a post leaving cert tech competition.",
+      "url": "https://github.com/Luke-F-W/NagiSphere-Games-Fleadh-2026",
+      "image": "https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/ProjImages/NagiSphere.jpg"
+    },
+    {
+      "name": "Computer Specs Reader",
+      "description": "A team made project with the goal of displaying PCI devices, RAM usage, CPU usage and disk usage on linux machines, also outputs data in a HTML document, CSV and insert into an SQLite table. Despite this being a coursework project, I have found great usage in this in testing at certain intervals how any applications on my desktop, especially scripts made by me. I learned so much about teamwork, and i found it an interesting change of pace, as i generally have worked on my projects alone.",
+      "url": "https://github.com/omulhall/cs4421-comp-org-project",
+      "image": "https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/ProjImages/comporg.png"
+    },
+    {
+      "name": "GitHub",
+      "description": "To see more works, see my GitHub.",
+      "url": "https://github.com/Luke-F-W",
+      "image": {
+        "light": "https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/ProjImages/githublogoblack.png",
+        "dark": "https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/ProjImages/githublogowhite.webp"
+      }
+    }
+  ]
+}
