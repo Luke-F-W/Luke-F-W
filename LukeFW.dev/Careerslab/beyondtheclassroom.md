@@ -1,6 +1,4 @@
-# Beyond the classroom
-
-I have engaged in a number of different projects and events within my time
+# Projects, Talks and Anywhere in between!
 
 ---
 
@@ -16,11 +14,84 @@ I participated in a bake sale for NOVAS, a charity dedicated to helping homeless
 ![Bake Sale](https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/Careerslab/Images/BakeSale.jpg "San Juan Mountains")
 
 ---
-## Tines Hackathon
+## ISE x Tines Hackathon
 
 I participated in a hackathon with some of my friends: Anastasia, Charlie, Eoin and Cathal. Together, we built "Ten Packs Of Sugar" with Tines' new 3B model. The system was designed to help a food bank plan how to manage its volunteers, making a streamlined system for coordinating volunteers, and planning how to run its events.
 
+I learned:
+- How to manage multiple tasks at the same time under time constraints, as this was also during the bake sale.
+- How to quickly wrap my head around new technologies to solve problems
+
 ![Bake Sale](https://media.licdn.com/dms/image/v2/D4D22AQGQaJQrHLibhQ/feedshare-shrink_800/B4DaI3oTZkI4Ak-/0/1796229642060?e=1798675200&v=beta&t=A7dkN1jPq2imt6ER7aNg0FoN4kTIVMeNanIJqAiNo5Q "San Juan Mountains")
+
+---
+## Hilt Recruitment Employability Talk
+
+Sinéad English came to our university to speak about modern day recruitment tactics and different types of interviews. She spoke about tactics that can be used in an interview, such as the STAR(R) method
+
+STAR(R) stands for: 
+- Situation
+- Task
+- Action
+- Result
+- Reflection
+She said it was a good way to frame a question, She said she likes to group the S and the T together.
+
+I found the talk very helpful in terms of planning for Interviews, and how to  prepare, as I would often prepare rigid speeches to certain topics, she said this was generally not a great idea, and instead to follow a more loose, unformatted but connected way of planning questions, so speeches come across as much more natural.
+
+I learned:
+- How to utilise the STAR(R) method for seamless and in depth answers in interviews.
+- The difference between types of interviews, like asynchronous, online and in person interviews, and how to prepare for each.
+
+![Bake Sale](https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/Careerslab/Images/hilt.webp "San Juan Mountains")
+
+---
+## Dr George Dierberger's Talk
+
+George Dierberger came to our university to talk about his time at 3M, in which he did alot for projects there, But unlike most who would talk of their latest and greatest, and how they pulled it off, he took a more unconventional route, and spoke extensively on their least successful project, which was a grip material.
+
+Dr Dierberger spoke about how their material was highly effective, And that they got many high ranking players wearing it, But their competition was not very fond of their growing marketshare, and so got their material banned in competitions. With their material banned in competitions, their marketshare shrunk dramatically.
+
+He also spoke about risk management, and determining if involving yourself in a certain project was worth the risk of it failing.
+
+I learned:
+- You can do everything right, plan ahead in detail, and still fail.
+- Risk management, and determining if a project is worth investing time and money into.
+
+
+![Bake Sale](https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/Careerslab/Images/georgedier.webp "San Juan Mountains")
+
+---
+# Birgit Penzenstadler's Talk
+
+Birgit Penzenstadler came to give a speech to our year about her life experience, such as how she ended up in IT, Which came from her wanting to do a graphics design course, but as her parents wouldn't be too pleased with that, she chose a different course, which had a module in graphic design. This course was within the realm of software engineering.
+
+She has lived in many countries. Starting in Germany, where she was born and did her course, from there she went to Australia, to Africa and America.
+
+She believes heavily in sustainability, and even was one of the people behind the Karlskrona Manifesto and her beliefs on how sustainability and longevity are fundamentally intertwined.
+
+I learned:
+- how sustainability of software is crucial
+- That life can have chaotic and unexpected turns, but despite that, it doesn't mean your not where your meant to be.
+
+![Bake Sale](https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/Careerslab/Images/birgit.webp "San Juan Mountains")
+
+---
+## Eoin P. O'Brien's talk
+
+Eoin's talk focused mostly on the start-ups he has engaged in within the last decade, His first start-up was focused on covid contact tracing using an item one can carry, this item also protected users privacy. I found this very interesting.
+
+In the start up after, which he called "Stokka", he focuses less on the tech behind the start up, but on his team. He emphasises that it is crucial you have full trust in your team, and also that you all have different skill sets that you can all leverage. 
+
+He also spoke about venture capital, and while it can help with building up your start-up rapidly, it means you also loose control over what you build. You can also fund it yourself, by building a small start-up, that generates some profit, then expanding with that profit.
+
+Hearing Eoin talk about his experience with his start ups made me think what my start up will be based on, I have played around with the idea for quite a while. 
+
+I learned:
+- A basic understanding of how venture capital works, along with its pros and cons.
+- What a good team looks like for building a start-up.
+
+![Bake Sale](https://raw.githubusercontent.com/Luke-F-W/Luke-F-W/refs/heads/main/LukeFW.dev/Careerslab/Images/eoin.webp "San Juan Mountains")
 
 ---
 ## Whopathon 
@@ -52,7 +123,6 @@ In October I got to go to the Radisson hotel for a Conferring Ceremony, from Sep
 
 ---
 ## TUS Games Fleadh
-
 
 In February, I got to participate in the TUS Games Fleadh, representing Mulgrave Street Campus in the TUS Games Fleadh. My robot, Which i called Nagisphere, Won runner-up, My strategy involved revolving around the SentryBot, and using linear targeting to shoot at enemies.
 
