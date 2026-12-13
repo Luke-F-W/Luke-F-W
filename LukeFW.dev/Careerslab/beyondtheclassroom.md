@@ -19,6 +19,7 @@ I participated in a bake sale for NOVAS, a charity dedicated to helping homeless
 I participated in a hackathon with some of my friends: Anastasia, Charlie, Eoin and Cathal. Together, we built "Ten Packs Of Sugar" with Tines' new 3B model. The system was designed to help a food bank plan how to manage its volunteers, making a streamlined system for coordinating volunteers, and planning how to run its events.
 
 I learned:
+
 - How to manage multiple tasks at the same time under time constraints, as this was also during the bake sale.
 - How to quickly wrap my head around new technologies to solve problems
 
@@ -40,6 +41,7 @@ She said it was a good way to frame a question, She said she likes to group the 
 I found the talk very helpful in terms of planning for Interviews, and how to  prepare, as I would often prepare rigid speeches to certain topics, she said this was generally not a great idea, and instead to follow a more loose, unformatted but connected way of planning questions, so speeches come across as much more natural.
 
 I learned:
+
 - How to utilise the STAR(R) method for seamless and in depth answers in interviews.
 - The difference between types of interviews, like asynchronous, online and in person interviews, and how to prepare for each.
 
@@ -55,6 +57,7 @@ Dr Dierberger spoke about how their material was highly effective, And that they
 He also spoke about risk management, and determining if involving yourself in a certain project was worth the risk of it failing.
 
 I learned:
+
 - You can do everything right, plan ahead in detail, and still fail.
 - Risk management, and determining if a project is worth investing time and money into.
 
@@ -71,6 +74,7 @@ She has lived in many countries. Starting in Germany, where she was born and did
 She believes heavily in sustainability, and even was one of the people behind the Karlskrona Manifesto and her beliefs on how sustainability and longevity are fundamentally intertwined.
 
 I learned:
+
 - how sustainability of software is crucial
 - That life can have chaotic and unexpected turns, but despite that, it doesn't mean your not where your meant to be.
 
@@ -88,6 +92,7 @@ He also spoke about venture capital, and while it can help with building up your
 Hearing Eoin talk about his experience with his start ups made me think what my start up will be based on, I have played around with the idea for quite a while. 
 
 I learned:
+
 - A basic understanding of how venture capital works, along with its pros and cons.
 - What a good team looks like for building a start-up.
 
