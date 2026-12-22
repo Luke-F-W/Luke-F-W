@@ -128,6 +128,14 @@
     "youtubeMusic": "https://music.youtube.com/watch?v=I_5lEJjGgto"
   },
   {
+    "name": "Duvet",
+    "link": "https://open.spotify.com/track/7urtwZEtOypb3r8HNi42dT",
+    "artist": "bôa",
+    "artwork": "https://i.scdn.co/image/ab67616d0000e1a3ec743375ac494655ed0db2fb",
+    "appleMusic": "https://music.apple.com/us/song/1596227762",
+    "youtubeMusic": "https://music.youtube.com/watch?v=o7fgFaXKVa0"
+  },
+  {
     "name": "Something Good",
     "link": "https://open.spotify.com/track/38B09YXp40vr2PKjjPiX76?si=767ccfc21e7c402e",
     "artist": "alt-J",
@@ -640,14 +648,6 @@
     "youtubeMusic": "https://music.youtube.com/watch?v=MdAzl3sOwmY"
   },
   {
-    "name": "Long Tall Texan",
-    "link": "https://open.spotify.com/track/2r2xd0A8xQAdhfntdlVNuL",
-    "artist": "Miss Behavin",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273bc9cc9978fecf3d789e317a5",
-    "appleMusic": null,
-    "youtubeMusic": "https://music.youtube.com/watch?v=UOdrBiCPKfI"
-  },
-  {
     "name": "Brother Louie",
     "link": "https://open.spotify.com/track/5zWZ9iNevP0397xB3jWV2z",
     "artist": "Modern Talking",
@@ -656,12 +656,20 @@
     "youtubeMusic": "https://music.youtube.com/watch?v=b5EZp76Oxhw"
   },
   {
-    "name": "99 Luftballons (2009)",
-    "link": "https://open.spotify.com/track/6OLw64FeN5bwM5vtO6Rz3w?si=e9366b1d16994bbd",
+    "name": "99 Luftballons",
+    "link": "https://open.spotify.com/track/4ZhPLoMzZwewHLLjV1J15c",
     "artist": "Nena",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b27334ad6ae6185a9f5d53183eec",
-    "appleMusic": "https://music.apple.com/us/album/99-luftballons/1446014467?i=1446014714&uo=4",
-    "youtubeMusic": "https://music.youtube.com/watch?v=zdq0zdkSeh8"
+    "artwork": "https://i.scdn.co/image/ab67616d0000e1a30a043c8c45330aa972c46339",
+    "appleMusic": "https://music.apple.com/us/song/1446013598",
+    "youtubeMusic": "https://music.youtube.com/watch?v=hiwgOWo7mDc"
+  },
+  {
+    "name": "Nur geträumt",
+    "link": "https://open.spotify.com/track/0ukySDr4uEzZE36s7t7X8E?si=ea6f0cabd70c4517",
+    "artist": "Nena",
+    "artwork": "https://i.scdn.co/image/ab67616d0000e1a37e51ffd6a2e8f77ffd56bb8f",
+    "appleMusic": "https://music.apple.com/us/song/1446014712",
+    "youtubeMusic": "https://music.youtube.com/watch?v=HEGRwUuWn64"
   },
   {
     "name": "Welcome To The 60's",
