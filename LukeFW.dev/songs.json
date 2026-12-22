@@ -269,7 +269,7 @@
     "artist": "Current Joys",
     "artwork": "https://i.scdn.co/image/ab67616d0000b27347fb9584a92fac92a3c5875b",
     "appleMusic": "https://music.apple.com/us/album/new-flesh/694181450?i=694181812&uo=4",
-    "youtubeMusic": null
+    "youtubeMusic": "https://music.youtube.com/watch?v=UfiAcrhq4q4"
   },
   {
     "name": "Kids",
@@ -278,22 +278,6 @@
     "artwork": "https://i.scdn.co/image/ab67616d0000b27349e640de689d8f9c10104f2a",
     "appleMusic": "https://music.apple.com/us/album/kids/1776704787?i=1776704788&uo=4",
     "youtubeMusic": "https://music.youtube.com/watch?v=pqZMV_DfwDo"
-  },
-  {
-    "name": "Kids",
-    "link": "https://open.spotify.com/track/3pyyGVqWvRMq43qtJBzxe0",
-    "artist": "Current Joys",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273598ddce1c2fd05f5987ecb67",
-    "appleMusic": "https://music.apple.com/us/album/kids/1776704787?i=1776704788&uo=4",
-    "youtubeMusic": "https://music.youtube.com/watch?v=pqZMV_DfwDo"
-  },
-  {
-    "name": "New Flesh",
-    "link": "https://open.spotify.com/track/6HJxxqHWMdidwTVZmZWeHU",
-    "artist": "Current Joys",
-    "artwork": "https://i.scdn.co/image/ab67616d0000b273aa34e56c440a5e8790b524c3",
-    "appleMusic": "https://music.apple.com/us/album/new-flesh/694181450?i=694181812&uo=4",
-    "youtubeMusic": null
   },
   {
     "name": "Starman",
@@ -556,7 +540,7 @@
     "link": "https://open.spotify.com/track/0IUprcNjE2hDtlvY8rq2W9",
     "artist": "Lovejoy",
     "artwork": "https://i.scdn.co/image/ab67616d0000b2734d45507688e64ea6bfb98068",
-    "appleMusic": null,
+    "appleMusic": "https://music.apple.com/us/song/one-day/1636696925",
     "youtubeMusic": "https://music.youtube.com/watch?v=LcZddC3tb30"
   },
   {
@@ -580,7 +564,7 @@
     "link": "https://open.spotify.com/track/4Zcz6saEkOII3PlXd9gN3o",
     "artist": "MARINA",
     "artwork": "https://i.scdn.co/image/ab67616d0000b27336f6918170afcb7fe66130e5",
-    "appleMusic": null,
+    "appleMusic": "https://music.apple.com/us/song/hermit-the-frog/371519879",
     "youtubeMusic": "https://music.youtube.com/watch?v=sCyEAXRb7T0"
   },
   {
@@ -764,7 +748,7 @@
     "link": "https://open.spotify.com/track/25z6kpmIwkCUqk2IORrJ5v",
     "artist": "Penelope Scott",
     "artwork": "https://i.scdn.co/image/ab67616d0000b273512ced983959d4b2e259e907",
-    "appleMusic": null,
+    "appleMusic": "https://music.apple.com/us/song/r%C3%A4t/6780762670",
     "youtubeMusic": "https://music.youtube.com/watch?v=LpxT9TLGoLI"
   },
   {
@@ -772,7 +756,7 @@
     "link": "https://open.spotify.com/track/2Eh6bvihTFDwAjHBEYnbgH",
     "artist": "Penelope Scott",
     "artwork": "https://i.scdn.co/image/ab67616d0000b27335fe5caff4a3bcaf77c29798",
-    "appleMusic": null,
+    "appleMusic": "https://music.apple.com/us/song/7-oclock/6780754971",
     "youtubeMusic": "https://music.youtube.com/watch?v=AudzgqmfGg0"
   },
   {
@@ -916,7 +900,7 @@
     "link": "https://open.spotify.com/track/7rDtBn4kp0rUPF7S3oVbDZ",
     "artist": "The Dresden Dolls",
     "artwork": "https://i.scdn.co/image/ab67616d0000b273b14150554feae1822a6ace59",
-    "appleMusic": null,
+    "appleMusic": "https://music.apple.com/us/song/night-reconnaissance/281163787",
     "youtubeMusic": "https://music.youtube.com/watch?v=qKIYO-fSxbo"
   },
   {
@@ -1036,8 +1020,8 @@
     "link": "https://open.spotify.com/track/5ExWCOYjZbMEZCIdlfH2dO?si=9cd4bc320c504910",
     "artist": "TV Girl",
     "artwork": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
-    "appleMusic": null,
-    "youtubeMusic": null
+    "appleMusic": "https://music.apple.com/us/song/song-about-me/1623924745",
+    "youtubeMusic": "https://music.youtube.com/watch?v=IynkDGS2Ez0"
   },
   {
     "name": "Taking What's Not Yours",
@@ -1045,7 +1029,7 @@
     "artist": "TV Girl",
     "artwork": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
     "appleMusic": "https://music.apple.com/us/album/taking-whats-not-yours/1623924742?i=1623924744&uo=4",
-    "youtubeMusic": null
+    "youtubeMusic": "https://music.youtube.com/watch?v=Z_bRcz9ujIw"
   },
   {
     "name": "Not Allowed",
@@ -1061,7 +1045,7 @@
     "artist": "TV Girl",
     "artwork": "https://i.scdn.co/image/ab67616d0000b27317be70ce1bd38ac1ab54fe08",
     "appleMusic": "https://music.apple.com/us/album/safeword/1623924742?i=1623924752&uo=4",
-    "youtubeMusic": null
+    "youtubeMusic": "https://music.youtube.com/watch?v=qlBxecf0RRU"
   },
   {
     "name": "Blue Hair",
@@ -1093,14 +1077,14 @@
     "artist": "Will Wood",
     "artwork": "https://i.scdn.co/image/ab67616d0000b27332a57eb1fae94aa3fed0c49b",
     "appleMusic": "https://music.apple.com/us/album/i-me-myself/422316027?i=422316159&uo=4",
-    "youtubeMusic": null
+    "youtubeMusic": "https://music.youtube.com/watch?v=SgnSMftcFN0"
   },
   {
     "name": "The Main Character",
     "link": "https://open.spotify.com/track/2NHntfUPC17b0nmilAWl87?si=76f8f4eb5ae24762",
     "artist": "Will Wood",
     "artwork": "https://i.scdn.co/image/ab67616d0000aa5478a1762c3df46ddd8f994ffd",
-    "appleMusic": "https://music.apple.com/us/song/the-main-character/1755912860",
+    "appleMusic": "https://music.apple.com/us/song/the-main-character/1755912860&uo=4",
     "youtubeMusic": "https://music.youtube.com/watch?v=RkHMKUhsBtU&si=D1kBk-JdZoJWCZTw&drli=1"
   },
   {
